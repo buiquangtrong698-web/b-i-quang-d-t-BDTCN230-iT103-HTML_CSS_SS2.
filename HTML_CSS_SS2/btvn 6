@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+
+    </head>
+    <body>
+        <table border="1">
+            <caption>
+            </caption>
+            <thead>
+                <th><b> STT</b></th>
+                <th><b> NAME</b></th>
+                <th><b> AGE</b></th>
+                <th><b> EMAIL</b></th>
+                <th><b> STATUS</b></th> 
+                <th colspan="3"><b> ACTION</b></th>
+            </thead>
+           <tbody>
+                <tr>
+                    <td> 1</td>
+                    <td> Nguyễn Văn A</td>
+                    <td> 18</td>
+                    <td> nguyenvana@gmail.com</td>
+                    <td> hoạt động</td>
+                    <td><button> xóa</button></td>
+                    <td><button> sửa</button></td>
+                    <td rowspan="4"> xóa tất cả</td>
+                </tr>
+                 <tr>
+                    <td> 2</td>
+                    <td> Trần Văn B</td>
+                    <td> 23</td>
+                    <td> tranvanb@gmail.com</td>
+                    <td> hoạt động</td>
+                    <td><button> xóa</button></td>
+                </tr>
+                 <tr>
+                    <td> 3</td>
+                    <td> Phạm Thị C</td>
+                    <td> 19</td>
+                    <td> phamthic@gmail.com</td>
+                    <td> hoạt động</td>
+                    <td><button> xóa</button></td>
+                    <td><button> sửa</button></td>
+                </tr>
+                 <tr>
+                    <td> 3</td>
+                    <td> Phan Văn D</td>
+                    <td> 18</td>
+                    <td> Phanvand@gmail.com</td>
+                    <td> không hoạt động</td>
+                    <td><button> xóa</button></td>
+                    <td><button> sửa</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+</html>

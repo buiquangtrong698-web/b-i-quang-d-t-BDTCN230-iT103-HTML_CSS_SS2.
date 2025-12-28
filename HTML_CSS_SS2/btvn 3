@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+
+    </head>
+    <tbody>
+        <table border="1">
+            <thead>
+                <tr>
+                <th colspan ="3"><b> Thông Tin Ca Nhân</b></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th> họ tên</th>
+                    <th> nguyễn a</th>
+                </tr>
+                <tr>
+                    <th rowspan="2"> địa chỉ</th>
+                    <td> hà nội</td>
+                </tr>
+                <tr>
+                    <td> hồ chí minh</td>
+                </tr>
+    </tbody>
+    </table> 
+</tbody>
+</html>
